@@ -1,6 +1,6 @@
 - link do drugiego egzaminu- https://zawodowe.edu.pl/arkusze-praktyczne/inf-03/inf03-2025-czerwiec-02/
 
-ORFEI 'Tam De'
+ORFEI 'Tam De' <3
 - Знаєш, в полоні розгублених дум
 - Часом поглинає той сум
 - І може це був лише сон
