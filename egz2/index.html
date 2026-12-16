@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Planer zadań</title>
     <link rel="stylesheet" href="styl.css">
+    <script href="script.js" defer></script>
 </head>
 <body>
 
@@ -15,19 +16,21 @@
         <h2>Moje zadania</h2>
     </header>
     <nav>
-        <form action=""></form>
+        <input type="text" id="input" placeholder="Dodaj zadanie..." required>
         <button></button>
     </nav>
     <main>
         <li>
-            <ul>Wyprowadzić psa</ul>
-            <ul>Gimnastyka</ul>
-            <ul>Zakupy</ul>
-            <ul>Spacer z kumplem</ul>
-            <ul>Odrabianie lekcji z młodszą siostrą</ul>
-            <ul>Projekt na geografię</ul>
+            <ul>Wyprowadzić psa<button onclick="wykonaj(this)">Wykonane</button></ul>
+            <ul>Gimnastyka<button onclick="wykonaj(this)">Wykonane</button></ul>
+            <ul>Zakupy<button onclick="wykonaj(this)">Wykonane</button></ul>
+            <ul>Spacer z kumplem<button onclick="wykonaj(this)">Wykonane</button></ul>
+            <ul>Odrabianie lekcji z młodszą siostrą<button onclick="wykonaj(this)">Wykonane</button></ul>
+            <ul>Projekt na geografię<button onclick="wykonaj(this)">Wykonane</button></ul>
         </li>
     </main>
-    <footer><h3>Notatki: Mikolaj Golonka</h3></footer>
+    <footer>
+        <h3>Notatki: Mikolaj Golonka</h3>
+    </footer>
 </body>
 </html>
