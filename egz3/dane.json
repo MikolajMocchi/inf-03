@@ -1,4 +1,4 @@
-pacjenci = {
+var pacjenci = {
     "id": "1",
     "imie": "Agnieszka",
     "nazwisko": "Nowak",
